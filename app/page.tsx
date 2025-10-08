@@ -11,15 +11,19 @@ import Navbar from "@/components/navbar";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950">
-      <Navbar />
-      <Hero />
-      <About />
-      <Skills />
-      <Experience />
-      <Projects />
-      <Contact />
-      <Footer />
-    </main>
+    <>
+      <header className="mb-5">
+        <Navbar />
+      </header>
+      <main className="min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950">
+        <Hero />
+        <About />
+        <Skills />
+        <Experience />
+        <Projects />
+        <Contact />
+        <Footer />
+      </main>
+    </>
   );
 }
