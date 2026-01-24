@@ -6,17 +6,42 @@ import { useRef } from "react";
 import { Card } from "@/components/ui/card";
 
 const skills = [
+  // Frontend
   "HTML",
   "CSS",
-  "JavaScript",
+  "JavaScript (ES6+)",
   "TypeScript",
   "React",
-  "TailwindCSS",
   "Next.js",
-  "AWS",
+  "Tailwind CSS",
+
+  // Backend & APIs
+  "RESTful APIs",
   "Supabase",
-  "MongoDB",
-  "RESTful API ",
+  "Prisma, Drizzle ORM",
+  "DB Neon",
+
+  // AI & Automation
+  " (LLM Integration)",
+  "AI-powered workflows",
+  "Vapi API integrations",
+  "n8n workflow automation",
+  "Prompt-based features",
+
+  // CMS & E-commerce
+  "WordPress",
+  "WooCommerce",
+  "Multilingual Websites",
+  "Booking Systems",
+
+  // Cloud & Deployment
+  "AWS",
+  "Vercel",
+
+  // Tools & Workflow
+  "Git",
+  "GitHub",
+  "Docker",
 ];
 
 export function Skills() {

@@ -62,8 +62,7 @@ export function Hero() {
               transition={{ duration: 0.8, delay: 0.4 }}
               className="text-xl md:text-2xl text-slate-300 mb-4 font-medium"
             >
-              Frontend Developer who loves creating interactive, scalable web
-              applications.
+              Web Developer building interactive and scalable web applications
             </motion.p>
 
             <motion.p
@@ -72,8 +71,10 @@ export function Hero() {
               transition={{ duration: 0.8, delay: 0.6 }}
               className="text-lg text-slate-400 mb-8"
             >
-              My purpose is to build solutions that offer dynamic UI, high
-              performance, and delightful UX.
+              I build modern web applications and SaaS products with a focus on
+              clean UI, performance, and real business value. I enjoy turning
+              complex ideas into simple, user-friendly digital products that
+              people actually use.
             </motion.p>
 
             <motion.div
@@ -91,7 +92,7 @@ export function Hero() {
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Button>
               <Link
-                href="CV-of-ISHAQ.pdf"
+                href="cv-ishaq.pdf"
                 target="_blank"
                 className="bg-gradient-to-r flex flex-row  self-center   from-purple-500 to-blue-500 py-2 px-4 rounded-md font-medium  relative overflow-hidden hover:from-purple-600 hover:to-blue-600 text-white shadow-lg shadow-blue-500/50 transition-all duration-300"
                 download

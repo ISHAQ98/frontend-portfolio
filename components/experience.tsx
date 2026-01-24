@@ -38,8 +38,9 @@ export function Experience() {
                   <li className="flex items-start gap-2">
                     <span className="text-blue-400 mt-1">•</span>
                     <span>
-                      Built responsive and accessible websites using React.js,
-                      Next.js, and Tailwind CSS
+                      Built full-stack web applications and SaaS products using
+                      React, Next.js, TypeScript, TailwindCSS, and
+                      PostgreSQL/Drizzle ORM and more tools
                     </span>
                   </li>
                   <li className="flex items-start gap-2">
@@ -52,8 +53,17 @@ export function Experience() {
                   <li className="flex items-start gap-2">
                     <span className="text-blue-400 mt-1">•</span>
                     <span>
-                      Integrated RESTful APIs and optimized performance for
-                      faster load times
+                      Integrated RESTful APIs, payment systems, and AI-powered
+                      workflows (Groq API, Vapi, n8n) to automate tasks and
+                      improve efficiency.
+                    </span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-blue-400 mt-1">•</span>
+                    <span>
+                      Delivered business websites and e-commerce solutions using
+                      WordPress, WooCommerce, and multilingual setups for
+                      clients.
                     </span>
                   </li>
                 </ul>

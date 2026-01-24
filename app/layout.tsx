@@ -12,9 +12,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Ishaq Zinelabidine - Frontend  Developer",
+  title: "Ishaq Zinelabidine | Web  Developer",
   description:
-    "Professional portfolio of Ishaq Zinelabidine, Frontend Developer specializing in React, Next.js, and modern web technologies.",
+    "Professional portfolio of Ishaq Zinelabidine, Full-Stack Developer specializing in React, Next.js, and modern web technologies.",
   icons: {
     icon: "/favicon.ico", // or "/favicon.png"
   },

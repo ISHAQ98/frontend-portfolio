@@ -10,7 +10,7 @@ import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { Github, Linkedin, Mail } from "lucide-react";
+import { Github, Instagram, Linkedin, Mail, Youtube } from "lucide-react";
 
 export function Contact() {
   const ref = useRef(null);
@@ -115,6 +115,25 @@ export function Contact() {
                 className="p-3 bg-slate-800/50 rounded-lg hover:bg-slate-700 transition-colors"
               >
                 <Linkedin className="h-6 w-6 text-slate-300" />
+              </a>
+              {/* Instagram */}
+              <a
+                href="https://www.instagram.com/ishaq.dev"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-3 bg-slate-800/50 rounded-lg hover:bg-slate-700 transition-colors"
+                title="Instagram"
+              >
+                <Instagram className="h-6 w-6 text-slate-300" />
+              </a>
+              <a
+                href="https://www.youtube.com/@solowebwiz" // replace with your channel link
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-3 bg-slate-800/50 rounded-lg hover:bg-slate-700 transition-colors"
+                title="YouTube Channel"
+              >
+                <Youtube className="h-6 w-6 text-slate-300" />
               </a>
               <a
                 href="mailto:zinelabidine98@gmail.com"
