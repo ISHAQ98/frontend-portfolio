@@ -29,7 +29,7 @@ export function Experience() {
               </div>
               <div className="flex-1">
                 <h3 className="text-xl font-bold text-slate-200 mb-2">
-                  Frontend Developer (Freelance / Contract)
+                  Full stack Developer (Freelance / Contract)
                 </h3>
                 <p className="text-slate-400 mb-4">
                   Remote • Jan 2025 - Present

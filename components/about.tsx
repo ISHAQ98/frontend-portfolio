@@ -28,14 +28,6 @@ export function About() {
               focus on writing clean, maintainable code and delivering reliable
               solutions that solve real business problems.
             </p>
-
-            <p className="text-lg text-slate-300 leading-relaxed text-center mb-4">
-              I&apos;ve built a full-stack SaaS platform from scratch, including
-              features such as authentication, subscriptions, dashboards, and
-              AI-powered workflows. I&apos;ve also worked on multiple business
-              websites, including e-commerce and multilingual projects booking
-              systems.
-            </p>
           </Card>
         </motion.div>
       </div>

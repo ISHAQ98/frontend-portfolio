@@ -62,7 +62,7 @@ export function Projects() {
                     <img
                       src={project.image}
                       alt={`${project.title} Screenshot`}
-                      className="w-full h-full object-cover"
+                      className="w-full h-full object-center"
                     />
                   </div>
 

@@ -99,7 +99,7 @@ export function Contact() {
               </p>
             )}
 
-            <div className="flex justify-center gap-6 mt-8 pt-8 border-t border-slate-800">
+            <div className="flex flex-wrap justify-center gap-6 mt-8 pt-8 border-t border-slate-800">
               <a
                 href="https://github.com/ishaq98"
                 target="_blank"
